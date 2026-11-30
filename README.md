@@ -4,3 +4,4 @@
 
 - [WebView2 安装包（Releases）](https://github.com/JJosephph/ms-edge-tts-gui-webview2/releases)：暂未发布。
 - [原版 GUI（开源项目）](https://github.com/JJosephph/ms-edge-tts-gui)
+- [新版 UI 交互教程](https://edgettsgui.ainav.site/#webview2-guide)
