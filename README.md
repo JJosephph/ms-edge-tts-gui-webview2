@@ -4,12 +4,12 @@ WebView2 edition release downloads and feedback.
 
 ## Latest Release
 
-- Version: `1.7.4`
+- Version: `1.7.5`
 - Windows: x64
-- Installer: [EdgeTTSGui-WebView2-Setup.exe](https://github.com/JJosephph/ms-edge-tts-gui-webview2/releases/download/v1.7.4/EdgeTTSGui-WebView2-Setup.exe)
-- Size: 162.5 MiB
-- SHA-256: `2e852b2326afe0bbc9a6e545a3122b640c137912eef61846141f79b6e2dc092d`
-- Synthesis engine: `edge-tts 7.4.1`
+- Installer: [EdgeTTSGui-WebView2-Setup.exe](https://github.com/JJosephph/ms-edge-tts-gui-webview2/releases/download/v1.7.5/EdgeTTSGui-WebView2-Setup.exe)
+- Size: 163.1 MiB
+- SHA-256: `8a1a3383ef164cf1016a8ffb822ec22470a6535659ad0fa5ef3edcf07ae088df`
+- Synthesis engine: `edge-tts 7.4.2`
 
 The independent installer can be installed alongside the classic edition.
 Microsoft Edge online voices require an internet connection. Temporary service
