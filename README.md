@@ -4,11 +4,11 @@ WebView2 edition release downloads and feedback.
 
 ## Latest Release
 
-- Version: `1.7.6`
+- Version: `1.7.7`
 - Windows: x64
-- Installer: [EdgeTTSGui-WebView2-Setup.exe](https://github.com/JJosephph/ms-edge-tts-gui-webview2/releases/download/v1.7.6/EdgeTTSGui-WebView2-Setup.exe)
-- Size: 164.7 MiB
-- SHA-256: `5063379a442395826dadeb55da5e1aaa5275fe795a2fb85ac2591612e71eab0e`
+- Installer: [EdgeTTSGui-WebView2-Setup.exe](https://github.com/JJosephph/ms-edge-tts-gui-webview2/releases/download/v1.7.7/EdgeTTSGui-WebView2-Setup.exe)
+- Size: 162.2 MiB
+- SHA-256: `f209724fe20be14a22b52465de01922f5baa417f2129667b68e2bad5484637c7`
 - Synthesis engine: `edge-tts 7.4.2`
 
 The independent installer can be installed alongside the classic edition.
@@ -28,9 +28,11 @@ The immutable startup and restore-default voice is
 
 ## Licensing
 
-The installer includes third-party notices and source archives for the
-redistributable components. `DISTRIBUTION.txt` and the `notices` directory in
-the installation folder provide component licenses and source information.
+The WebView2 edition is free to use and distributed as a Windows installer.
+This repository does not publish the WebView2 UI source code. See
+`notices/DISTRIBUTION.txt` in the installation folder for licensing and
+library replacement instructions. The corresponding third-party source
+archives are in `notices/sources/`.
 
 ## Project and Feedback
 
